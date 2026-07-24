@@ -15,6 +15,53 @@
     "sub": "Ready to become a champion?",
     "cta": "Start Your Journey"
   },
+  "products": {
+    "title": "Choose Your Program",
+    "subtitle": "From competition mentoring to career prep — all with experienced mentors.",
+    "groups": {
+      "competition": "Competition Mentoring",
+      "review": "Review Services",
+      "template": "Templates"
+    },
+    "choose": "Choose Program",
+    "digital": "Digital Product"
+  },
+  "decks": {
+    "title": "Previous Decks",
+    "subtitle": "Decks our Brilians built after mentoring with Brilientia."
+  },
+  "testimonials": {
+    "title": "What They Said About Us",
+    "subtitle": "Stories from Brilians who have been through the journey."
+  },
+  "people": {
+    "title": "People",
+    "subtitle": "Meet the mentors behind Brilientia — sharp yet fun senior mentors.",
+    "expertise": "Can mentor",
+    "achievements": "Achievements"
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Brilientia's journey since 2025.",
+    "missionTitle": "Our Mission",
+    "missionBody": "Helping Indonesian high-school and university students win business competitions and get career-ready — through warm, structured, consulting-grade mentoring. (Placeholder — edit via admin.)",
+    "hashtagTitle": "What does",
+    "hashtagBody": "#JadiBrilliant is a call for every Brilian: dare to try, keep growing, and shine on your own stage. (Placeholder — edit via admin.)",
+    "timelineTitle": "Our Journey",
+    "galleryPlaceholder": "Gallery photo (upload via admin)"
+  },
+  "mentees": {
+    "title": "List Mentee",
+    "subtitle": "Transparency of mentees and teams currently or previously mentored by Brilientia. This page also verifies referral eligibility.",
+    "colName": "Mentee / Team",
+    "colCategory": "Category",
+    "colStatus": "Status",
+    "sessions": "sessions"
+  },
+  "wall": {
+    "title": "Wall of Appreciation",
+    "subtitle": "Celebrating the Brilians who fought hard and achieved."
+  },
   "footer": {
     "tagline": "BPC, BCC, essay, and career-prep mentoring for Brilians across Indonesia.",
     "contact": "Contact",

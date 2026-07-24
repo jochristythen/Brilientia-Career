@@ -15,6 +15,53 @@
     "sub": "Udah siap jadi juara?",
     "cta": "Mulai Journey Kamu"
   },
+  "products": {
+    "title": "Pilih Program Kamu",
+    "subtitle": "Dari mentoring lomba sampai persiapan karier — semua bareng mentor yang berpengalaman.",
+    "groups": {
+      "competition": "Competition Mentoring",
+      "review": "Review Services",
+      "template": "Templates"
+    },
+    "choose": "Pilih Program",
+    "digital": "Produk Digital"
+  },
+  "decks": {
+    "title": "Previous Decks",
+    "subtitle": "Hasil deck para Brilian setelah mentoring bareng Brilientia."
+  },
+  "testimonials": {
+    "title": "What They Said About Us",
+    "subtitle": "Cerita para Brilian yang sudah menjalani journey-nya."
+  },
+  "people": {
+    "title": "People",
+    "subtitle": "Kenalan sama para mentor di balik Brilientia — kakak mentor yang jago tapi asik.",
+    "expertise": "Bisa mentoring",
+    "achievements": "Prestasi"
+  },
+  "about": {
+    "title": "Tentang Kami",
+    "subtitle": "Perjalanan Brilientia sejak 2025.",
+    "missionTitle": "Misi Kami",
+    "missionBody": "Membantu siswa SMA dan mahasiswa Indonesia berprestasi di lomba bisnis dan siap berkarier — lewat mentoring yang hangat, terstruktur, dan berkualitas konsultan. (Placeholder — edit via admin.)",
+    "hashtagTitle": "Apa arti",
+    "hashtagBody": "#JadiBrilliant adalah ajakan untuk setiap Brilian: berani mencoba, tekun berproses, dan bersinar di panggungnya masing-masing. (Placeholder — edit via admin.)",
+    "timelineTitle": "Journey Kami",
+    "galleryPlaceholder": "Foto galeri (upload via admin)"
+  },
+  "mentees": {
+    "title": "List Mentee",
+    "subtitle": "Transparansi mentee dan tim yang sedang atau sudah dimentori Brilientia. Halaman ini juga jadi verifikasi kode referral.",
+    "colName": "Mentee / Tim",
+    "colCategory": "Kategori",
+    "colStatus": "Status",
+    "sessions": "sesi"
+  },
+  "wall": {
+    "title": "Wall of Appreciation",
+    "subtitle": "Apresiasi untuk para Brilian yang sudah berjuang dan berprestasi."
+  },
   "footer": {
     "tagline": "Mentoring BPC, BCC, esai, dan persiapan karier untuk para Brilian di seluruh Indonesia.",
     "contact": "Kontak",

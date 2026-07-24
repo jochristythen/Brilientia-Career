@@ -1,11 +1,15 @@
 import Hero from "@/components/Hero";
+import ProductsGrid from "@/components/ProductsGrid";
+import DecksSlider from "@/components/DecksSlider";
+import Testimonials from "@/components/Testimonials";
 
 export default function HomePage() {
   return (
     <>
       <Hero />
-      {/* Products grid, deck slider, and testimonials land here next. */}
-      <section id="products" />
+      <ProductsGrid />
+      <DecksSlider />
+      <Testimonials />
     </>
   );
 }
