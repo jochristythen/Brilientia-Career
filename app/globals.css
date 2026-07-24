@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Brilientia design tokens — Brand Guideline v1.0 §1 */
+  --brilian-blue: #0858b0;
+  --deep-ocean: #003a70;
+  --royal-depth: #0a4a8c;
+  --ice-halo: #e8f0f8;
+  --frost-white: #f4f9fd;
+  --aqua-ribbon: #c9eef6;
+  --brilliant-lime: #f5f78e;
+  --champion-gold: #f2c94c;
+  --navy-ink: #14243a;
+  --slate-soft: #5a6b82;
+  --mist: #d7e0ea;
+  --brand-gradient: linear-gradient(135deg, #0a4a8c 0%, #0858b0 45%, #1b74d4 100%);
+  --shadow-soft: 0 8px 24px rgba(8, 88, 176, 0.1);
+}
+
+@layer base {
+  body {
+    @apply bg-frost-white font-sans text-navy-ink antialiased;
+  }
+}
+
+@layer components {
+  /* Pill button — primary CTA */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-brilian-blue px-7 py-3 font-heading text-sm font-semibold text-white shadow-soft transition-colors hover:bg-deep-ocean focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brilian-blue;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-mist bg-white px-6 py-2.5 font-heading text-sm font-semibold text-brilian-blue transition-colors hover:border-brilian-blue hover:bg-ice-halo;
+  }
+  .badge-pill {
+    @apply inline-flex items-center rounded-full px-3 py-1 text-xs font-medium tracking-wide;
+  }
+}

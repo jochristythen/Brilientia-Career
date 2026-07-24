@@ -1,0 +1,25 @@
+{
+  "nav": {
+    "home": "Home",
+    "people": "People",
+    "schedule": "Schedule",
+    "about": "About Us",
+    "listMentee": "List Mentee",
+    "wall": "Wall of Appreciation",
+    "cart": "Cart",
+    "login": "Login"
+  },
+  "hero": {
+    "welcome": "Welcome,",
+    "welcomeAccent": "Future Briliant!",
+    "sub": "Ready to become a champion?",
+    "cta": "Start Your Journey"
+  },
+  "footer": {
+    "tagline": "BPC, BCC, essay, and career-prep mentoring for Brilians across Indonesia.",
+    "contact": "Contact",
+    "follow": "Follow Us",
+    "links": "Pages",
+    "rights": "© Brilientia Career 2025. All rights reserved."
+  }
+}

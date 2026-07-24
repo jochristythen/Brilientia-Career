@@ -1,0 +1,25 @@
+{
+  "nav": {
+    "home": "Home",
+    "people": "People",
+    "schedule": "Jadwal",
+    "about": "Tentang Kami",
+    "listMentee": "List Mentee",
+    "wall": "Wall of Appreciation",
+    "cart": "Keranjang",
+    "login": "Masuk"
+  },
+  "hero": {
+    "welcome": "Welcome,",
+    "welcomeAccent": "Future Briliant!",
+    "sub": "Udah siap jadi juara?",
+    "cta": "Mulai Journey Kamu"
+  },
+  "footer": {
+    "tagline": "Mentoring BPC, BCC, esai, dan persiapan karier untuk para Brilian di seluruh Indonesia.",
+    "contact": "Kontak",
+    "follow": "Ikuti Kami",
+    "links": "Halaman",
+    "rights": "© Brilientia Career 2025. All rights reserved."
+  }
+}
