@@ -9,7 +9,9 @@
       "PowerShell(New-Item -ItemType Directory -Force public)",
       "PowerShell(Copy-Item \"Brilientia Career Logo.png\" \"public\\\\logo.png\")",
       "PowerShell(Copy-Item \"Brilientia Header.png\" \"public\\\\header.png\")",
-      "PowerShell(Test-Path \"node_modules\\\\next\\\\package.json\"; if \\(Test-Path \"node_modules\\\\next\\\\package.json\"\\) { \\(Get-Content \"node_modules\\\\next\\\\package.json\" -Raw -ErrorAction SilentlyContinue | ConvertFrom-Json\\).version }; \\(Get-ChildItem node_modules -Directory\\).Count)"
+      "PowerShell(Test-Path \"node_modules\\\\next\\\\package.json\"; if \\(Test-Path \"node_modules\\\\next\\\\package.json\"\\) { \\(Get-Content \"node_modules\\\\next\\\\package.json\" -Raw -ErrorAction SilentlyContinue | ConvertFrom-Json\\).version }; \\(Get-ChildItem node_modules -Directory\\).Count)",
+      "PowerShell(& \"$env:LOCALAPPDATA\\\\nodejs-portable\\\\node-v22.23.1-win-x64\\\\node.exe\" \"node_modules\\\\typescript\\\\bin\\\\tsc\" --noEmit; if \\($?\\) { \"TYPECHECK OK\" })",
+      "PowerShell(& \"$env:LOCALAPPDATA\\\\nodejs-portable\\\\node-v22.23.1-win-x64\\\\node.exe\" _verify_supabase.mjs; Remove-Item _verify_supabase.mjs -Force)"
     ]
   }
 }
