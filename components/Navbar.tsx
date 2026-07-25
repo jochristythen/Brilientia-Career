@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { useI18n } from "@/lib/i18n";
+import { useCart } from "@/lib/cart";
 import LanguageSwitch from "@/components/LanguageSwitch";
 
 const navLinks = [
@@ -18,8 +19,8 @@ const navLinks = [
 export default function Navbar() {
   const { t } = useI18n();
   const [open, setOpen] = useState(false);
-  // Cart count comes from the cart store once the cart is built.
-  const cartCount = 0;
+  const { count, hydrated } = useCart();
+  const cartCount = hydrated ? count : 0;
 
   return (
     <header className="sticky top-0 z-50 border-b border-mist/60 bg-frost-white/90 backdrop-blur">

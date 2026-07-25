@@ -6,6 +6,7 @@ import {
 } from "next/font/google";
 import "./globals.css";
 import { I18nProvider } from "@/lib/i18n";
+import { CartProvider } from "@/lib/cart";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
@@ -44,9 +45,11 @@ export default function RootLayout({
         className={`${poppins.variable} ${jakarta.variable} ${playfair.variable} flex min-h-screen flex-col`}
       >
         <I18nProvider>
-          <Navbar />
-          <main className="flex-1">{children}</main>
-          <Footer />
+          <CartProvider>
+            <Navbar />
+            <main className="flex-1">{children}</main>
+            <Footer />
+          </CartProvider>
         </I18nProvider>
       </body>
     </html>

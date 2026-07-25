@@ -131,6 +131,43 @@ export const products: Product[] = [
   },
 ];
 
+export type Mode = "individu" | "team";
+
+/** Competition mentoring pricing (Master Prompt §3: P1 team per-person, P2 individu). */
+export const COMP_TEAM_PER_PERSON = 100000;
+export const COMP_INDIVIDU_PRICE = 250000;
+
+/**
+ * Registration-flow metadata per product, kept separate so the §3 product
+ * table above stays the untouched single source of truth for names/prices.
+ */
+export type ProductMeta = {
+  /** Numeric price in IDR for cart subtotals; null when price is TBA / dynamic. */
+  priceValue: number | null;
+  supportsTeam?: boolean;
+  competitionSelect?: boolean;
+  askPurpose?: boolean;
+  defaultMode?: Mode;
+  orderCategory?: string;
+};
+
+export const productMeta: Record<string, ProductMeta> = {
+  P1: { priceValue: null, supportsTeam: true, competitionSelect: true, askPurpose: true, defaultMode: "team" },
+  P2: { priceValue: null, supportsTeam: true, competitionSelect: true, askPurpose: true, defaultMode: "individu" },
+  P4: { priceValue: 99000, askPurpose: true, orderCategory: "BCC [Individu]" },
+  P10: { priceValue: null, askPurpose: true, orderCategory: "Essay" },
+  P3: { priceValue: 100000, orderCategory: "BMC" },
+  P7: { priceValue: 50000, orderCategory: "LinkedIn" },
+  P8: { priceValue: 75000, orderCategory: "CV Review" },
+  P6: { priceValue: 75000, orderCategory: "LinkedIn" },
+  P5: { priceValue: 100000, orderCategory: "Template" },
+  P9: { priceValue: 19500, orderCategory: "Template" },
+};
+
+export function metaOf(id: string): ProductMeta {
+  return productMeta[id] ?? { priceValue: null };
+}
+
 export type DeckPreview = {
   id: string;
   teamName: string;
