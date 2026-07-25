@@ -2,7 +2,7 @@
 
 import { useRef } from "react";
 import { useI18n } from "@/lib/i18n";
-import { deckPreviews } from "@/lib/seed";
+import type { DeckPreview } from "@/lib/seed";
 
 function ArrowButton({
   direction,
@@ -32,7 +32,7 @@ function ArrowButton({
   );
 }
 
-export default function DecksSlider() {
+export default function DecksSlider({ decks }: { decks: DeckPreview[] }) {
   const { t } = useI18n();
   const trackRef = useRef<HTMLDivElement>(null);
 
@@ -60,7 +60,7 @@ export default function DecksSlider() {
           ref={trackRef}
           className="-mx-4 mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 sm:mx-0 sm:px-0"
         >
-          {deckPreviews.map((deck) => (
+          {decks.map((deck) => (
             <figure
               key={deck.id}
               className="w-72 shrink-0 snap-start overflow-hidden rounded-card bg-white shadow-soft"

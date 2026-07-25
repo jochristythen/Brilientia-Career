@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useI18n } from "@/lib/i18n";
-import { testimonials } from "@/lib/seed";
+import type { Testimonial } from "@/lib/seed";
 
 function initialsOf(name: string) {
   return name
@@ -34,10 +34,16 @@ function Stars({ rating }: { rating: number }) {
   );
 }
 
-export default function Testimonials() {
+export default function Testimonials({
+  testimonials,
+}: {
+  testimonials: Testimonial[];
+}) {
   const { t } = useI18n();
   const [index, setIndex] = useState(0);
-  const current = testimonials[index];
+
+  if (testimonials.length === 0) return null;
+  const current = testimonials[index % testimonials.length];
 
   const step = (dir: 1 | -1) =>
     setIndex((i) => (i + dir + testimonials.length) % testimonials.length);

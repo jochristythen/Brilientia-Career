@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useI18n } from "@/lib/i18n";
-import { products, type Product, type ProductGroup } from "@/lib/seed";
+import type { Product, ProductGroup } from "@/lib/seed";
 
 const groupOrder: ProductGroup[] = ["competition", "review", "template"];
 
@@ -57,7 +57,7 @@ function ProductCard({ product }: { product: Product }) {
   );
 }
 
-export default function ProductsGrid() {
+export default function ProductsGrid({ products }: { products: Product[] }) {
   const { t } = useI18n();
 
   return (
